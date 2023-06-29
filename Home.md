@@ -13,7 +13,7 @@ Alluvio NetIM helps companies proactively discover, collect & monitor infrastruc
 - MSS310 (with Energy Monitor)
 - Meross Cloud Account
 
-### Server to run the script regularly
+### Server for periodic execution of the script
 Basically, you can take any system that can run Python scripts. In the wiki, we use an Ubuntu server.
 - [Ubuntu Server 22.04 LTS](https://ubuntu.com/download/server)
 
