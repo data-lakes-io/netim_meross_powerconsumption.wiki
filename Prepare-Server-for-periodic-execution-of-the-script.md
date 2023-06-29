@@ -5,6 +5,8 @@ This can easily be done via a cron job on a Linux system. However, to get better
 # Prepare Ubuntu Server
 Please install the following packages on your Ubuntu system:  
 `sudo apt install nodejs python3-pip python3-venv nano`
+  
+  
 
 # Install Cronicle
 ## Execute Cronicle Installation script
@@ -18,7 +20,9 @@ Please install the following packages on your Ubuntu system:
 
 Give it a minute to decide to become primary, then send your browser to the server on the correct port:    
 
-`sudo http://YOUR_SERVER_HOSTNAME:3012/`
+`http://YOUR_SERVER_HOSTNAME:3012/`
+  
+  
   
 
 # Install NetIM Meross Power Consumption Script
@@ -83,6 +87,41 @@ Please modify the following parameters:
 | -------- | ------ |
 | apiEmail | Email of your Meross Cloud Account |
 | apiPassword | Meross Cloud Account Password |
+  
+  
+## Test Script
+Please execute the following commands to test your script:  
+`cd /opt/netim_meross_powerconsumption/code`  
+
+`source venv/bin/activate`  
+
+`python3 /opt/netim_meross_powerconsumption/code/main.py`  
+
+`deactivate`  
+  
+  
+## Create Cronicle Scheduler Task
+* Login into your Cronicle UI (http://YOUR_SERVER_HOSTNAME:3012/) with admin/admin
+* Selected **Schedule**
+* Press **Add Event...**
+* Enter an **Event Name** (such as Instant Power Consumption Meross)
+* Check the checkbox at **Event Enabled**
+* Select General **Category**
+* At **Plugin* select **Shell Script** an enter the following Script Sources
+`#!/bin/bash  
+
+cd /opt/netim_meross_powerconsumption/code  
+
+source venv/bin/activate  
+
+python3 /opt/netim_meross_powerconsumption/code/main.py  
+
+deactivate  `
+  
+* Select **Add Date/Time Stamps to Log** in the Plugin Parameters
+* At **Timing** select Hourly and all Minutes (:00,:05,:10,:15,:20,:25,:30,:35,:40,:45,:50,:55). The event will run text should be displayed as **Every 5 minutes**  
+* Save the Event
+
 
 
 
