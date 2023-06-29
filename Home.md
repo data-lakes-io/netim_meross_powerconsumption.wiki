@@ -16,3 +16,6 @@ Alluvio NetIM helps companies proactively discover, collect & monitor infrastruc
 ### Server to run the script regularly
 Basically, you can take any system that can run Python scripts. In the wiki, we use an Ubuntu server.
 - [Ubuntu Server 22.04 LTS](https://ubuntu.com/download/server)
+
+## Comment / Limitation
+The Meross plugs and the underlying API are designed for consumers. When planning your project, this should be considered, as it is still unknown, e.g. how many sockets can be used in a Meross account. We therefore recommend using power metering only on a limited scale.
