@@ -1,0 +1,1 @@
+The script must be periodic executed to request power consumption data from the Meross API and to import the data into Alluvio NetIM. We recommend using a virtual Ubuntu server, but you can use every other system too.
