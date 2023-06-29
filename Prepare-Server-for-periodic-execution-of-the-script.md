@@ -57,7 +57,8 @@ Create a config.py file with your credentials and NetIM URLs:
 
 
 ### Content of config.py:   
-`#!/usr/bin/env python  
+```
+#!/usr/bin/env python  
   
 netim = {  
     "coreApiBaseUrl": "https://192.168.5.97:8543",  
@@ -70,7 +71,8 @@ netim = {
 meross = {  
     "apiEmail":"<email>",  
     "apiPassword":"<password>"  
-}`  
+}
+``` 
   
 ### Required Changes on config.py
 Please modify the following parameters:  
@@ -91,13 +93,15 @@ Please modify the following parameters:
   
 ## Test Script
 Please execute the following commands to test your script:  
-`cd /opt/netim_meross_powerconsumption/code`  
+```
+cd /opt/netim_meross_powerconsumption/code 
 
-`source venv/bin/activate`  
+source venv/bin/activate 
 
-`python3 /opt/netim_meross_powerconsumption/code/main.py`  
+python3 /opt/netim_meross_powerconsumption/code/main.py   
 
-`deactivate`  
+deactivate   
+``` 
   
   
 ## Create Cronicle Scheduler Task
@@ -108,7 +112,9 @@ Please execute the following commands to test your script:
 * Check the checkbox at **Event Enabled**
 * Select General **Category**
 * At **Plugin* select **Shell Script** an enter the following Script Sources
-`#!/bin/bash  
+
+```
+#!/bin/bash  
 
 cd /opt/netim_meross_powerconsumption/code  
 
@@ -116,7 +122,9 @@ source venv/bin/activate
 
 python3 /opt/netim_meross_powerconsumption/code/main.py  
 
-deactivate  `
+deactivate
+```
+
   
 * Select **Add Date/Time Stamps to Log** in the Plugin Parameters
 * At **Timing** select Hourly and all Minutes (:00,:05,:10,:15,:20,:25,:30,:35,:40,:45,:50,:55). The event will run text should be displayed as **Every 5 minutes**  
