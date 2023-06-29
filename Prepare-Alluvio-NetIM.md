@@ -28,4 +28,7 @@ Summary
 * Review the configuration and close the wizard with Finish
 
 ## Comment
-The default Metric Class Name (Alluvio NetIM Power Consumption Metric) is used to identify the metric class in the script. When you modify the name, please modify the metricsName setting in the config.py too.
+The default Metric Class Name (Alluvio NetIM Power Consumption Metric) is used to identify the metric class in the script. When you modify the name, please modify the metricsName setting in the config.py as well.
+
+# Devices
+Please ensure that your NetIM Device list includes the device how you would like to monitor. The Device Name must fit to the Device Name in Meross. (The NetIM Device Name is case-insensitive, but the Meross Device Name must be configured in UPPER letters!
